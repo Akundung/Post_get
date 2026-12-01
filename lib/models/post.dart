@@ -16,15 +16,15 @@ class Post {
   factory Post.fromJson(Map<String, dynamic> json){
     return Post(
       id: json['id'],
-      userId: json["userId"],
-      title: json["title"],
-      body: json["body"],
+      userId: json['userId'],
+      title: json['title'],
+      body: json['body'],
     );
   }
 
   Map<String, dynamic> toJson(){
     return{
-      'userID' : userId,
+      'userId' : userId,
       'title' : title,
       'body' : body,
     };
